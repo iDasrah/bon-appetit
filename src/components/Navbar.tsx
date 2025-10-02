@@ -35,7 +35,7 @@ const Navbar = () => {
     }, [])
 
     return (
-        <nav className={`fixed top-0 left-0 right-0 z-50 p-4 text-white font-primary ${isScrolled ? "bg-white shadow-lg" : "bg-transparent"} flex items-center justify-between md:text-lg`}>
+        <nav className={`fixed top-0 left-0 right-0 z-50 p-4 font-primary ${isScrolled ? "bg-white shadow-lg text-black" : "bg-transparent text-white"} flex items-center justify-between md:text-lg transition-all duration-200`}>
             <a href="#home" className="font-qwitcher text-5xl link lg:text-6xl">Bon Appétit</a>
             <ul className="hidden md:flex md:gap-4">
                 {links.map((link, index) => (
@@ -54,7 +54,7 @@ const Navbar = () => {
 
             {
                 isMenuOpen && (
-                    <div className="absolute top-full left-0 right-0 shadow-lg md:hidden transform transition-all duration-200 origin-top animate-fade-in">
+                    <div className={`absolute top-full left-0 right-0 ${isScrolled && "bg-white"} shadow-lg md:hidden transform transition-all duration-200 origin-top animate-fade-in`}>
                         <ul className="flex flex-col p-4">
                             {links.map((link, index) => (
                                 <li key={index} className="py-2">
