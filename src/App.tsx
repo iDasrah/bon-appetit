@@ -4,7 +4,7 @@ import Hero from "./components/Hero.tsx";
 function App() {
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen font-merriweather">
         <Navbar />
         <Hero />
     </div>

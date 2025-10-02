@@ -1,8 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
 @import "tailwindcss";
 
 @theme {
     --font-qwitcher: "Qwitcher Grypen", cursive;
+    --font-merriweather: "Merriweather", serif;
+    --font-primary: "Roboto", sans-serif;
 }
 
 @layer components {
