@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar.tsx";
 import Hero from "./components/Hero.tsx";
 import Menu from "./components/Menu.tsx";
+import About from "./components/About.tsx";
 
 function App() {
 
@@ -9,6 +10,7 @@ function App() {
         <Navbar />
         <Hero />
         <Menu />
+        <About />
     </div>
   )
 }
