@@ -1,1 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400;700&display=swap');
 @import "tailwindcss";
+
+@theme {
+    --font-qwitcher: "Qwitcher Grypen", cursive;
+}
+
+@layer components {
+    .link {
+        @apply hover:text-blue-500 transition-all duration-200;
+    }
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fade-in 0.2s ease-out;
+}
