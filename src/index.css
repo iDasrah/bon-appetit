@@ -53,3 +53,8 @@
 .animate-fade-in {
     animation: fade-in 0.2s ease-out;
 }
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+}
