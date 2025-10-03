@@ -3,6 +3,7 @@ import Hero from "./components/Hero.tsx";
 import Menu from "./components/Menu.tsx";
 import About from "./components/About.tsx";
 import Contact from "./components/Contact.tsx";
+import Footer from "./components/Footer.tsx";
 
 function App() {
 
@@ -13,6 +14,7 @@ function App() {
         <Menu />
         <About />
         <Contact />
+        <Footer />
     </div>
   )
 }
